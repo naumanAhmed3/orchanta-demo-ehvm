@@ -370,7 +370,7 @@ export const DEALS: Deal[] = [
     cac: 18,
     paybackMonths: 3.3,
     organicShare: 55,
-    asking: 47_800_000,
+    asking: 58_900_000,
     cohort: [100, 66, 53, 43, 35, 30, 27],
     diligence: [
       { label: "Clean P&L (24 mo)", ready: true },
@@ -431,7 +431,7 @@ export const DEALS: Deal[] = [
     cac: 15,
     paybackMonths: 2.9,
     organicShare: 62,
-    asking: 58_400_000,
+    asking: 66_700_000,
     cohort: [100, 62, 49, 39, 32, 28, 25],
     diligence: [
       { label: "Clean P&L (24 mo)", ready: false },
@@ -551,7 +551,7 @@ export const DEALS: Deal[] = [
     cac: 23,
     paybackMonths: 3.7,
     organicShare: 47,
-    asking: 42_300_000,
+    asking: 73_500_000,
     cohort: [100, 68, 56, 45, 37, 33, 29],
     diligence: [
       { label: "Clean P&L (24 mo)", ready: false },
